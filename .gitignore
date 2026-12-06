@@ -1,0 +1,14 @@
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editör
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Gizli bilgiler (sunucu eklenirse)
+.env
+.env.*
+node_modules/
